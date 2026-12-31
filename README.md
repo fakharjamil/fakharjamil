@@ -33,4 +33,6 @@ I've also worked on mentorship platforms, social apps, and much more.
 
 If you're building in outreach, hiring or auto-apply, or you need an engineer who understands both the code and the sales side, I'd love to chat.
 
-[LinkedIn](https://www.linkedin.com/in/fakhar-jamil) · [GitHub](https://github.com/fakharjamil)
+fakharjamil9@gmail.com
+<!--
+[LinkedIn](https://www.linkedin.com/in/fakhar-jamil) · [GitHub](https://github.com/fakharjamil) -->
