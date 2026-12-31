@@ -14,7 +14,7 @@ In **7+ years** I've built for very different worlds:
 
 - 📨 **Sales tech**: LinkedIn outreach, auto-apply and lead-gen tools. This is the space I've been obsessed with for the last **3+ years**. I've used **29** of these tools myself.
 - 🎓 **Edtech**: learning platforms, and tools that help students pick the right university abroad.
-(`- 🤝 **HR tech & recruiting**: I've taken **1,500+ engineering interviews** and helped **19 developers** land remote jobs.`)**
+<!-- - 🤝 **HR tech & recruiting**: I've taken **1,500+ engineering interviews** and helped **19 developers** land remote jobs.`)** -->
 - 🛒 **E-commerce**: from a bootstrapped online store to Makro PRO, Thailand's No. 1 grocery app.
 
 I've also worked on mentorship platforms, social apps, and much more.
